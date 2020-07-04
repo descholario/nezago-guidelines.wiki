@@ -17,10 +17,10 @@ The commit message footer, must be inside square bracket, and starts with {Finis
 Note: The head is separated from the body with an empty space, and the body separated from the footer with empty space
 
 ## Example of the commit message
-feat: User signup
+    feat: User signup
 
-- Write signup failing test
-- Add signup controller
-- Add signup endpoint
+    - Write signup failing test
+    - Add signup controller
+    - Add signup endpoint
 
-[Finishes#1111111]
+    [Finishes#1111111]
