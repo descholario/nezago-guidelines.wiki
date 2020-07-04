@@ -1,0 +1,1 @@
+This project is an open-source to everyone, we allow anyone to use these guidelines, in their institutions, companies, or personal project. Let's make our world a place worthy living!
