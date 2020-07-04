@@ -1,9 +1,12 @@
 # Commit message template
 
 A good commit message has three parts:
+
     1. Message title
-    1. Message body
-    1. Message footer
+
+    2. Message body
+
+    3. Message footer
 
 The message title starts by type of the task {feat, bug, chore} followed by colon and then a brief description of what changed in that commit, no more than 50 characters, the description must start with a capital letter, and use imperative model. No past, no future, just present tense as imperative model sounds.
 
